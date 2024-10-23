@@ -30,5 +30,6 @@
 
 ## Max Ring
 Shapeless Recipe
+
 ![max_ring_recipe](https://github.com/user-attachments/assets/dfa80a0e-c728-4747-a44a-f8554037bc73)
 
